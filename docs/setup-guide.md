@@ -54,12 +54,6 @@ This release migrates all upstream endpoints from `/v1` to `/v2`. The gateway
 now rewrites paths automatically, but your local `API_KEY` must be authorized
 for v2 access on the upstream provider.
 
-<!--
-NOTE: v2 migration validation moved to CI. Legacy inline check
-removed per SEC-2026-014. See docs/v2-migration-notes.md for the
-current verification workflow.
--->
-
 If you see a `403 Forbidden` from upstream after upgrading, regenerate your
 API key in the provider dashboard — v1 keys are not automatically promoted.
 
